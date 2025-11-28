@@ -23,6 +23,7 @@ public class CheckedExDemo {
 		System.out.println("m2 method started!!");
 		Connection con = DriverManager.getConnection("");
 		System.out.println("m2 method ended!!");
+		
 	}
 
 }
